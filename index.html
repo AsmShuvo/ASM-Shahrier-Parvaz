@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASM Shahrier Parvaz | Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">AP</span>
+        <span class="logo-text">ASM Parvaz</span>
+      </div>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow fade-in-up">Portfolio</p>
+          <h1 class="hero-title fade-in-up delay-1">ASM Shahrier Parvaz</h1>
+          <p class="hero-subtitle fade-in-up delay-2">
+            B.Sc. in Computer Science and Engineering<br />
+            Shahjalal University of Science and Technology, Sylhet, Bangladesh
+          </p>
+
+          <div class="hero-actions fade-in-up delay-3">
+            <div class="hero-contacts">
+              <div class="contact-group">
+                <span class="contact-label">Get in touch</span>
+                <div class="contact-icons">
+                  <a id="phoneLink" class="contact-icon" aria-label="Phone">
+                    <i class="fa-solid fa-phone"></i>
+                  </a>
+                  <a id="emailLink" class="contact-icon" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-group">
+                <span class="contact-label">Profiles</span>
+                <div class="contact-icons">
+                  <a id="linkedinLink" class="contact-icon" aria-label="LinkedIn" target="_blank" rel="noreferrer">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a id="githubLink" class="contact-icon" aria-label="GitHub" target="_blank" rel="noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <a id="resumeBtn" class="btn-primary" target="_blank" rel="noreferrer">
+              <span class="btn-primary-icon">
+                <i class="fa-solid fa-download"></i>
+              </span>
+              <span class="btn-primary-text">See Résumé</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual tilt-card">
+          <div class="hero-visual-inner">
+            <div class="hero-visual-ring"></div>
+            <img
+              src="https://i.ibb.co.com/k6PsMxHF/megemini.png"
+              alt="Portrait of ASM Shahrier Parvaz"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Background</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-card tilt-card">
+          <div class="education-card-inner">
+            <div class="education-logo-wrap">
+              <img
+                src="https://i.ibb.co.com/KzVGGDLq/image.png"
+                alt="Shahjalal University of Science and Technology logo"
+                class="education-logo"
+              />
+            </div>
+            <div class="education-content">
+              <h3 class="education-degree">B.Sc. in Computer Science and Engineering</h3>
+              <p class="education-uni">Shahjalal University of Science and Technology</p>
+              <p class="education-location">Sylhet, Bangladesh</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competitive Programming Section -->
+    <section class="section cp-section" id="competitive-programming">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Competitive Programming</p>
+          <h2 class="section-title">Code, Contests & Ratings</h2>
+        </div>
+
+        <div class="cp-grid">
+          <article class="cp-card tilt-card">
+            <div class="cp-card-header">
+              <div class="cp-logo cp-logo-cf">
+                <img
+                  src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/codeforces.svg"
+                  alt="Codeforces logo"
+                />
+              </div>
+              <div>
+                <h3 class="cp-title">Codeforces</h3>
+                <p class="cp-subtitle">Specialist · Max rating 1459</p>
+              </div>
+            </div>
+            <div class="cp-links">
+              <a id="cfPrimaryLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span>Handle 1</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a id="cfAltLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span>Handle 2</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="cp-card tilt-card">
+            <div class="cp-card-header">
+              <div class="cp-logo cp-logo-cc">
+                <img
+                  src="https://cdn.codechef.com/sites/all/themes/abessive/cc-logo.svg"
+                  alt="CodeChef logo"
+                />
+              </div>
+              <div>
+                <h3 class="cp-title">CodeChef</h3>
+                <p class="cp-subtitle">3★ · Max rating 1623</p>
+              </div>
+            </div>
+            <div class="cp-links">
+              <a id="ccLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span>Profile</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="cp-card tilt-card">
+            <div class="cp-card-header">
+              <div class="cp-logo cp-logo-lc">
+                <img
+                  src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/leetcode.svg"
+                  alt="LeetCode logo"
+                />
+              </div>
+              <div>
+                <h3 class="cp-title">LeetCode</h3>
+                <p class="cp-subtitle">~2000 problems · 80+ contests</p>
+              </div>
+            </div>
+            <div class="cp-links">
+              <a id="lcLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span class="cp-link-logo">
+                  <img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/leetcode.svg"
+                    alt="LeetCode logo"
+                  />
+                </span>
+                <span>LeetCode</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="cp-card tilt-card">
+            <div class="cp-card-header">
+              <div class="cp-logo cp-logo-vj">
+                <img
+                  src="https://i.ibb.co.com/mrWRVwxH/image.png"
+                  alt="VJudge logo"
+                />
+              </div>
+              <div>
+                <h3 class="cp-title">VJudge</h3>
+                <p class="cp-subtitle">Practice hub & virtual contests</p>
+              </div>
+            </div>
+            <div class="cp-links">
+              <a id="vjLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span class="cp-link-logo">
+                  <img
+                    src="https://i.ibb.co.com/mrWRVwxH/image.png"
+                    alt="VJudge logo"
+                  />
+                </span>
+                <span>VJudge</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="cp-card tilt-card cp-card-wide">
+            <div class="cp-card-header">
+              <div class="cp-logo cp-logo-hr">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div>
+                <h3 class="cp-title">Samsung R&D Contest 2025</h3>
+                <p class="cp-subtitle">43rd Place · Bangladesh</p>
+              </div>
+            </div>
+            <p class="cp-description">
+              Strong performance in a national-level coding contest, demonstrating speed and
+              reliability under pressure.
+            </p>
+            <div class="cp-links">
+              <a id="srbdLink" class="cp-link" target="_blank" rel="noreferrer">
+                <span>View leaderboard</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathon Experience -->
+    <section class="section hackathon" id="hackathon">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Hackathon Experience</p>
+          <h2 class="section-title">CUET API Avengers Televerse 1.0 (2025)</h2>
+        </div>
+
+        <div class="hackathon-card tilt-card">
+          <div class="hackathon-card-inner">
+            <div class="hackathon-details">
+              <div class="hackathon-meta">
+                <span class="hackathon-badge">1st Runner-up</span>
+                <span class="hackathon-tags">Microservices · Redis · RabbitMQ · CQRS · Outbox</span>
+              </div>
+
+              <p class="hackathon-summary">
+                Built a high-performance microservices system using Redis, RabbitMQ, CQRS,
+                and a transactional outbox for secure and fast payment processing.
+              </p>
+
+              <p class="hackathon-links">
+                <a href="https://github.com/nayemwrzz/CUETHACK" target="_blank" rel="noreferrer">GitHub Repository</a>
+                <span class="separator">•</span>
+                <a href="https://drive.google.com/file/d/1tq-orp2Qs_0Gb62NatheQPd-8UFTspxh/view" target="_blank" rel="noreferrer">Certificate</a>
+              </p>
+
+              <p class="hackathon-story">
+                Short story: With no prior knowledge of microservices, we spent 8 hours researching
+                and brainstorming on the spot, leveraging AI effectively to develop a solution.
+                Our presentation went exceptionally well and the judges were highly impressed.
+                This hackathon significantly boosted our ability to adapt to new technologies,
+                learn quickly, and stay motivated.
+              </p>
+            </div>
+
+            <div class="hackathon-gallery">
+              <img src="https://i.ibb.co.com/6cp4t9SW/image.png" alt="Hackathon screenshot 1" loading="lazy" />
+              <img src="https://i.ibb.co.com/bR3Rc0Qx/image.png" alt="Hackathon screenshot 2" loading="lazy" />
+              <img src="https://i.ibb.co.com/prKq9XP3/image.png" alt="Hackathon screenshot 3" loading="lazy" />
+              <img src="https://i.ibb.co.com/vvw18HCg/image.png" alt="Hackathon screenshot 4" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Placeholder sections for smooth nav scrolling -->
+    <section id="about" class="placeholder-section"></section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Projects</p>
+          <h2 class="section-title">Selected Work</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card tilt-card">
+            <div class="project-card-header">
+              <div>
+                <h3 class="project-title">EasyTurf – Football Turf Booking Platform</h3>
+                <p class="project-subtitle">Built a full-stack turf booking web app with real-time slot management and analytics dashboard.</p>
+              </div>
+              <a class="project-cta" href="https://github.com/AsmShuvo/Easy_Turf-An_online_Turf_booking_App" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <ul class="project-highlights">
+              <li>Real-time booking & availability sync</li>
+              <li>Analytics dashboard for usage & revenue</li>
+            </ul>
+            <div class="project-stack">
+              <span class="tech-pill">
+                <i class="fa-brands fa-react"></i>
+                React
+              </span>
+              <span class="tech-pill">
+                <i class="fa-brands fa-node-js"></i>
+                Express
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/postgresql.svg" alt="PostgreSQL" />
+                PostgreSQL
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/prisma.svg" alt="Prisma" />
+                Prisma
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/firebase.svg" alt="Firebase" />
+                Firebase Auth
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/reactquery.svg" alt="React Query" />
+                React Query
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/recharts.svg" alt="Recharts" />
+                Recharts
+              </span>
+              <span class="tech-pill">
+                <i class="fa-brands fa-tailwind"></i>
+                TailwindCSS
+              </span>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card">
+            <div class="project-card-header">
+              <div>
+                <h3 class="project-title">Track Expense AI – AI-Powered Expense Tracker</h3>
+                <p class="project-subtitle">Developed an AI-powered expense tracker with automated categorization and secure authentication.</p>
+              </div>
+              <a class="project-cta" href="https://github.com/AsmShuvo/AI-Integrated-Expense-Tracker-NextJS-UPDATED-" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <ul class="project-highlights">
+              <li>Auto-categorization using OpenAI</li>
+              <li>Secure auth & scalable data model</li>
+            </ul>
+            <div class="project-stack">
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/nextdotjs.svg" alt="Next.js" />
+                Next.js
+              </span>
+              <span class="tech-pill">
+                <i class="fa-brands fa-tailwind"></i>
+                TailwindCSS
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/clerk.svg" alt="Clerk" />
+                Clerk
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/openai.svg" alt="OpenAI" />
+                OpenAI
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/prisma.svg" alt="Prisma" />
+                Prisma
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/postgresql.svg" alt="PostgreSQL" />
+                PostgreSQL
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/vercel.svg" alt="Vercel" />
+                Vercel
+              </span>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card">
+            <div class="project-card-header">
+              <div>
+                <h3 class="project-title">Bike Rental Platform – Full-Stack Web App</h3>
+                <p class="project-subtitle">Built a responsive bike rental platform with booking system and admin dashboard.</p>
+              </div>
+              <a class="project-cta" href="https://github.com/AsmShuvo/MOBIKE" target="_blank" rel="noreferrer">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <ul class="project-highlights">
+              <li>Booking flow with availability and payment validation</li>
+              <li>Admin dashboard for fleet & booking management</li>
+            </ul>
+            <div class="project-stack">
+              <span class="tech-pill">
+                <i class="fa-brands fa-react"></i>
+                React
+              </span>
+              <span class="tech-pill">
+                <i class="fa-brands fa-tailwind"></i>
+                TailwindCSS
+              </span>
+              <span class="tech-pill">
+                <i class="fa-brands fa-node-js"></i>
+                Express.js
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongodb.svg" alt="MongoDB" />
+                MongoDB
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongoose.svg" alt="Mongoose" />
+                Mongoose
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/firebase.svg" alt="Firebase" />
+                Firebase Auth
+              </span>
+              <span class="tech-pill">
+                <img class="tech-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/stripe.svg" alt="Stripe" />
+                Stripe
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Programming Skills</p>
+          <h2 class="section-title">Core Competencies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 class="skill-title">Languages</h3>
+            <div class="skill-pill-grid">
+              <span class="skill-pill"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Frameworks & Libraries</h3>
+            <div class="skill-pill-grid">
+              <span class="skill-pill"><i class="fa-brands fa-react"></i> React</span>
+              <span class="skill-pill"><i class="fa-brands fa-node-js"></i> Express</span>
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/nextdotjs.svg" alt="Next.js" /> Next.js</span>
+              <span class="skill-pill"><i class="fa-brands fa-tailwind"></i> TailwindCSS</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Databases & ORM/ODM</h3>
+            <div class="skill-pill-grid">
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mysql.svg" alt="MySQL" /> MySQL</span>
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongodb.svg" alt="MongoDB" /> MongoDB</span>
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/prisma.svg" alt="Prisma" /> Prisma</span>
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongoose.svg" alt="Mongoose" /> Mongoose</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">Tools & Platforms</h3>
+            <div class="skill-pill-grid">
+              <span class="skill-pill"><i class="fa-brands fa-github"></i> Git & GitHub</span>
+              <span class="skill-pill"><img class="skill-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/postman.svg" alt="Postman" /> Postman</span>
+              <span class="skill-pill">DSA & OOP</span>
+              <span class="skill-pill">DBMS</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3 class="skill-title">AI & Productivity</h3>
+            <div class="skill-pill-grid">
+              <span class="skill-pill">MS Copilot</span>
+              <span class="skill-pill">CursorAI</span>
+              <span class="skill-pill">Antigravity</span>
+              <span class="skill-pill">Claude</span>
+              <span class="skill-pill">Gemini</span>
+              <span class="skill-pill">ChatGPT</span>
+              <span class="skill-pill">Deepseek</span>
+              <span class="skill-pill">Grok</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="skills-note">Core knowledge in DSA, OOP, and DBMS. Comfortable learning and applying new AI tools quickly.</p>
+      </div>
+    </section>
+
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Certifications</p>
+          <h2 class="section-title">Verified Credentials</h2>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <h3 class="cert-title">AWS Academy Graduate — Cloud Foundations</h3>
+              <a class="cert-link" href="https://drive.google.com/file/d/1--nCo7h-CG6nbcRHCjxZY0JRTi20b67C/view" target="_blank" rel="noreferrer">View certificate</a>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+            <div>
+              <h3 class="cert-title">Complete Web Development Course — Programming Hero</h3>
+              <a class="cert-link" href="https://drive.google.com/file/d/1bm4BDF_GzoP9pKRHvVCywXfkRxeqZr4x/view" target="_blank" rel="noreferrer">View certificate</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="placeholder-section"></section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
