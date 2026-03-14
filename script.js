@@ -86,8 +86,61 @@ function initNavToggle() {
   });
 }
 
+function initScrollSpy() {
+  const sections = Array.from(document.querySelectorAll("section[id]"));
+  const navLinks = Array.from(document.querySelectorAll(".nav-list a"));
+
+  if (!sections.length || !navLinks.length) return;
+
+  const setActiveLink = (id) => {
+    navLinks.forEach((link) => {
+      const href = link.getAttribute("href");
+      if (!href) return;
+      const isActive = href === `#${id}`;
+      link.classList.toggle("active", isActive);
+    });
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          setActiveLink(entry.target.id);
+        }
+      });
+    },
+    {
+      root: null,
+      rootMargin: "-35% 0px -55% 0px",
+      threshold: 0.2,
+    }
+  );
+
+  sections.forEach((section) => observer.observe(section));
+
+  // Smooth scroll for anchor links
+  navLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const href = link.getAttribute("href");
+      if (!href || !href.startsWith("#")) return;
+      const target = document.querySelector(href);
+      if (!target) return;
+      event.preventDefault();
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      // Close mobile nav after selection
+      const nav = document.getElementById("mainNav");
+      const toggle = document.getElementById("navToggle");
+      if (nav && toggle && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        toggle.classList.remove("active");
+      }
+    });
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initContactLinks();
   initCompetitiveProgrammingLinks();
   initNavToggle();
+  initScrollSpy();
 });
